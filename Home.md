@@ -8,7 +8,7 @@ A beautiful project lovingly made by Santacrab420.
 
 Utilizing existing projects: PKHeX / ALM / Ledybot (Thank Y'all!)
 
-Uses Luma's Input Redirection instead of NTR Input Redirection for offline/online access a## ### and home button use.
+Uses Luma's Input Redirection instead of NTR Input Redirection for offline/online access and home button use.
 
 Has new protocol and offsets to handle link trades.
 
