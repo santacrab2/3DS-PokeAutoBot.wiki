@@ -16,11 +16,16 @@ Next click on the settings Tab
 
 ## DiscordSettings
 Bot Trade Channel is where you put discord-channel-ID#(s) for channels you want your bot to do link trades in. 
-Bot WT Channel is where you put discord-channel-ID#(s) for channels you want your bot to post wondertrade countdowns in
-Token is where you put your Discord BotToken
+
+Bot WT Channel is where you put discord-channel-ID#(s) for channels you want your bot to post wondertrade countdowns in.
+
+Token is where you put your Discord BotToken.
 
 ## MainSettings
-Friend Code is where you put your 2/3DS's friend code
-GTS distribution is a true/false toggle (on/off) for if you want the bot to distribute pokemon on the GTS when idle
-Pokemon Wanted is the National Pokedex # of where you want the bot to start searching i.e. 1=Bulbasaur 2=Ivysaur
-WonderTrade is a true/false toggle (on/off) for if you want the bot to perform WonderTrades when idle
+Friend Code is where you put your 2/3DS's friend code.
+
+GTS distribution is a true/false toggle (on/off) for if you want the bot to distribute pokemon on the GTS when idle.
+
+Pokemon Wanted is the National Pokedex # of where you want the bot to start searching i.e. 1=Bulbasaur 2=Ivysaur.
+
+WonderTrade is a true/false toggle (on/off) for if you want the bot to perform WonderTrades when idle.
