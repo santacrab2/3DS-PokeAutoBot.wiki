@@ -4,7 +4,7 @@
 
 2. Start Boot NTR Selector - (if using custom snicker-port for multi-stream enable NTR debugger (*X+Y*))
 
-3. Start Luma Debugger and Input Redirection (*L+D-Pad Down+Select* to boot Luma Menu - Debugger is under Debugger options... Input Redirection is under Miscellaneous options...)
+3. Start Luma Input Redirection (*L+D-Pad Down+Select* to boot Luma Menu - Input Redirection is under Miscellaneous options...)
 
 4. Start Pokemon Sun / Moon or UltraSun / UltraMoon connect to the Festival Plaza to go online
 
