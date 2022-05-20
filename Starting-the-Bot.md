@@ -3,7 +3,7 @@
 1. Boot your 3DS
 
 2. Start Boot NTR Selector - (if using custom snicker-port for multi-stream enable NTR debugger (*X+Y*))<br>
-2.1 If using Mode3 make sure to press home after launching mode3, launch luma IR, open game, do not close mode3 before this let the message "close this software" come up as you boot into your game.
+2.1 If using Mode3 make sure to press home after launching mode3, launch luma IR, open game, do not close mode3 before this. Let the message "close this software" come up as you boot into your game.
 
 3. Start Luma Input Redirection (*L+D-Pad Down+Select* to boot Luma Menu - Input Redirection is under Miscellaneous options...)
 
